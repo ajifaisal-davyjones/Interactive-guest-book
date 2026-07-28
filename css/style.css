@@ -1,0 +1,132 @@
+:root {
+  --primary: #333d6d;
+  --secondary: #ffea93;
+  --accent: #8db355;
+  --dark: #000000;
+}
+
+body {
+  font-family: 'Libertinus Math', serif;
+  background: #fffdf4;
+}
+
+/* Navbar */
+
+.navbar {
+  background: var(--primary);
+}
+
+.logo {
+  font-family: 'Griffy', cursive;
+  font-size: 2rem;
+}
+
+.nav-link {
+  color: white !important;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: var(--secondary) !important;
+}
+
+/* Hero */
+
+.hero {
+  padding: 70px 0;
+}
+
+.hero-title {
+  font-family: 'Griffy', cursive;
+  font-size: 4rem;
+  color: var(--primary);
+}
+
+.hero-subtitle {
+  color: #555;
+}
+
+/* Card */
+
+.card {
+  border-radius: 15px;
+}
+
+.card-header {
+  background: var(--primary);
+  color: white;
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+/* Button */
+
+.submit-btn {
+  background: var(--primary);
+  color: white;
+}
+
+.submit-btn:hover {
+  background: var(--accent);
+  color: white;
+}
+
+/* List */
+
+.list-group-item {
+  border: none;
+  border-left: 6px solid var(--accent);
+  margin-bottom: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.list-group-item h5 {
+  color: var(--primary);
+}
+
+/* Footer */
+
+footer {
+  background: var(--dark);
+  color: white;
+  padding: 40px 0;
+}
+
+.social-icon i {
+  font-size: 30px;
+  margin: 15px;
+  transition: 0.3s;
+}
+
+.social-icon i:hover {
+  color: var(--secondary);
+  transform: translateY(-5px);
+}
+
+/* Responsive */
+
+@media (max-width: 992px) {
+  .hero-title {
+    font-size: 3rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 40px 0;
+  }
+
+  .hero-title {
+    font-size: 2.5rem;
+  }
+
+  .logo {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-title {
+    font-size: 2rem;
+  }
+}
